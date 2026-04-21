@@ -451,8 +451,17 @@ docker exec -it time-tracker-db psql -U postgres -d time_tracker
   - `findByEmployeeAndPeriod_EXPECT_mapperCalledWithCorrectParams()` → "findByEmployeeAndPeriod вызывает mapper с корректными параметрами".
   - `findByTaskId_EXPECT_mapperCalledWithCorrectTaskId()` → "findByTaskId вызывает mapper с корректным taskId".
 
+
+## Создание проекта
+- При создании проекта использовался чат-бот ИИ для следующих задач:
+  - Генерация нескольких тестов для приложения.
+  - Исправление ошибок с несовместимостью версий Swagger. 
+  - Создание большей части документации для проекта.
+  
 ## Примечания
 
 - Приложение инициализирует схему через `schema.sql` при старте.
 - Подключение к БД в Docker настроено на хост `db` (имя сервиса из `docker-compose.yml`).
 - Если порт `8080` или `5432` занят, измените проброс портов в `docker-compose.yml`.
+
+
